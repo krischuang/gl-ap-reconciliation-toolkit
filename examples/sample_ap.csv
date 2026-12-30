@@ -1,0 +1,8 @@
+date,reference,amount,status
+2026-10-01,BILL-2201,980.00,cleared
+2026-10-03,BILL-2202,145.50,cleared
+2026-10-04,BILL-2203,65.00,cleared
+2026-10-09,BILL-2206,500.00,cleared
+2026-10-12,CHK-7701,750.00,cleared
+2026-10-15,BILL-2208,210.00,cleared
+2026-10-16,BILL-2209,120.00,cancelled
