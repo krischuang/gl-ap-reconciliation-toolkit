@@ -57,6 +57,14 @@ why, is the actual trust signal here, more than marketing copy would be.
 — USD 19, one-time, not a subscription. Includes the script, SOP, sample data, the full
 automated test suite, and a changelog. 14-day no-questions refund.
 
+## Other things I've made
+- **[The CLI Developer's Quick-Reference Pack](https://kriskh.gumroad.com/l/glrrzp)** — a
+  7-page PDF covering the git, `gh`, pytest, regex, and shell commands you actually reach for,
+  organized by task.
+- **[Freelance Client Communication Prompt Pack](https://kriskh.gumroad.com/l/duvckh)** — 45
+  AI prompts for the client messages freelancers write over and over (proposals, invoicing,
+  scope creep, difficult conversations).
+
 ## License for *this* repository
 This documentation (README, methodology notes, example CSVs) is provided for informational
 purposes to accompany the paid product. It is not a license to the toolkit's source code,
