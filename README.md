@@ -2,8 +2,15 @@
 
 > **This repository is documentation only.** The toolkit itself (`reconcile.py`, the 28-test
 > automated suite, SOP, and support) is a paid, one-time download —
-> **[get it on Gumroad, USD 19](https://kriskh.gumroad.com/l/gl-ap-reconciliation-toolkit)**.
+> **[get it on Gumroad, USD 19](https://kriskh.gumroad.com/l/gl-ap-reconciliation-toolkit?utm_source=github_repo&utm_medium=readme&utm_campaign=docs_repo)**.
 > No source code for the tool is published here.
+
+## Free resources (no purchase required)
+- **[CHECKLIST.md](CHECKLIST.md)** — a standalone month-end GL↔AP reconciliation checklist.
+  Useful with or without this toolkit.
+- **[RECONCILIATION_EXCEPTIONS.md](RECONCILIATION_EXCEPTIONS.md)** — the six most common
+  causes of GL/AP mismatches after an ERP migration or in a disconnected-systems setup, and how
+  to diagnose them.
 
 ## The problem
 If your General Ledger and Accounts Payable data live in the **same** accounting system,
@@ -46,7 +53,7 @@ numbered list in `METHODOLOGY.md`. Writing that down publicly, including what wa
 why, is the actual trust signal here, more than marketing copy would be.
 
 ## Get the toolkit
-**[kriskh.gumroad.com/l/gl-ap-reconciliation-toolkit](https://kriskh.gumroad.com/l/gl-ap-reconciliation-toolkit)**
+**[kriskh.gumroad.com/l/gl-ap-reconciliation-toolkit](https://kriskh.gumroad.com/l/gl-ap-reconciliation-toolkit?utm_source=github_repo&utm_medium=readme&utm_campaign=docs_repo)**
 — USD 19, one-time, not a subscription. Includes the script, SOP, sample data, the full
 automated test suite, and a changelog. 14-day no-questions refund.
 
