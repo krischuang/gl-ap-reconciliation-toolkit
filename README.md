@@ -58,10 +58,13 @@ why, is the actual trust signal here, more than marketing copy would be.
 automated test suite, and a changelog. 14-day no-questions refund.
 
 ## Other things I've made
-- **[The CLI Developer's Quick-Reference Pack](https://kriskh.gumroad.com/l/glrrzp)** — a
+- **[Spreadsheet Model Risk Linter](https://gum.co/u/ynwzup5n)** — scans .xlsx workbooks for
+  hardcoded values inside formula regions, inconsistent formulas, circular references, and
+  external links. Same spreadsheet-risk territory as this toolkit, different check.
+- **[The CLI Developer's Quick-Reference Pack](https://gum.co/u/syaicwcg)** — a
   7-page PDF covering the git, `gh`, pytest, regex, and shell commands you actually reach for,
   organized by task.
-- **[Freelance Client Communication Prompt Pack](https://kriskh.gumroad.com/l/duvckh)** — 45
+- **[Freelance Client Communication Prompt Pack](https://gum.co/u/wemmmrhv)** — 45
   AI prompts for the client messages freelancers write over and over (proposals, invoicing,
   scope creep, difficult conversations).
 
